@@ -1,0 +1,7 @@
+# should hit (same meaning)
+How do I reset my password? | I forgot my password, how can I change it?
+Who is the CEO of Nvidia? | Who runs Nvidia?
+
+# must miss (look similar, different answer)
+How do I reset my password? | How do I reset my router?
+Who is the CEO of Nvidia? | Who is the CEO of AMD?

@@ -12,7 +12,6 @@ Notes: gateway overhead is about 0.17s before the first word.
 Changing localhost to 127.0.0.1 cut TTFT from ~0.5s to ~0.17s.
 
 ## Raw log
-(paste logs here)
 INFO:     127.0.0.1:12026 - "GET /chat?prompt=hello HTTP/1.1" 200 OK
 TTFT:  0.231s | Total: 1.548s | prompt : hello
 INFO:     127.0.0.1:12029 - "GET /chat?prompt=hello HTTP/1.1" 200 OK
