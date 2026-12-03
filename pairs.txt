@@ -1,7 +1,113 @@
 # should hit (same meaning)
 How do I reset my password? | I forgot my password, how can I change it?
 Who is the CEO of Nvidia? | Who runs Nvidia?
+What is the capital of France? | Which city is France's capital?
+How do I reverse a list in Python? | What's the Pythonic way to invert a list?
+What is the boiling point of water? | At what temperature does water boil?
+How can I cancel my subscription? | I want to stop my recurring plan, how do I do that?
+Why is the sky blue? | What makes the sky look blue?
+How do I check my disk space on Linux? | Linux command to see free storage space
+What does HTTP 404 mean? | Explain the 404 status code
+How many calories are in a banana? | What is the calorie count of one banana?
+How do I center a div in CSS? | Best way to align a div in the middle with CSS
+Summarize the plot of Inception | Give me a brief overview of what happens in the movie Inception
+How do I kill a process on a specific port in Linux? | Linux command to stop whatever is running on a given port
+What is the difference between PUT and PATCH in HTTP? | How does HTTP PATCH differ from PUT?
+How do I undo my last git commit without losing changes? | Roll back the most recent git commit but keep my code edits
+Why do we need an index in a SQL database? | What is the purpose of database indexing in SQL?
+How do I check my Python version in the terminal? | Command to see which version of Python is installed
+What causes a memory leak in Python? | Why do memory leaks happen in Python applications?
+How do I merge two dictionaries in Python? | Best way to combine two Python dicts into one
+What is the time complexity of binary search? | Big-O runtime of a binary search algorithm
+How do I create a virtual environment in Python? | Steps to set up a Python venv
+How do I sort a list of dictionaries by a key in Python? | Python code to order a list of dicts using a specific key
+What is a primary key in a relational database? | Explain the role of a primary key in SQL tables
+How do I remove duplicates from a Python list? | Ways to deduplicate items in a list in Python
+What is the speed of light in a vacuum? | How fast does light travel through empty space?
+How do I rename a local git branch? | Command to change the name of a branch in git
+What is the difference between TCP and UDP? | How do TCP and UDP protocols differ?
+How do I read a JSON file in Python? | Python snippet to load data from a JSON file
+What does CORS stand for in web development? | Meaning of the CORS acronym in browsers
+How do I check if a file exists in Python? | Pythonic way to verify whether a file path exists
+What is the largest planet in our solar system? | Which planet in the solar system has the biggest size?
+How do I delete a Docker container? | Command to remove a container in Docker
+What is an API rate limit? | Explain how rate limiting works on APIs
+How do I format a date in JavaScript? | Ways to convert a JS Date object into a formatted string
+What is the difference between SQL and NoSQL? | How do relational databases compare to NoSQL databases?
+How do I find a string inside files on Linux? | Linux command to search for text across files
+What is a deadlock in operating systems? | Explain what causes a deadlock between processes
+How do I flatten a nested list in Python? | Convert a list of lists into a single flat list in Python
+Who painted the Mona Lisa? | Which artist created the Mona Lisa?
+How do I list all running Docker containers? | Command to view active containers in Docker
+What is overfitting in machine learning? | Explain why a machine learning model overfits
+How do I update my billing address? | Where can I change the address on my payment method?
+What is the freezing point of water in Fahrenheit? | At how many degrees Fahrenheit does water freeze?
+How do I take a screenshot on Windows? | Shortcut to capture the screen on a Windows PC
+What does RAM stand for? | Full form of the computer term RAM
+How do I delete a remote branch in git? | Git command to remove a branch from origin
+Why do airplanes leave white trails in the sky? | What causes contrails behind jets?
+How do I check open ports on Linux? | Linux command to see which ports are listening
+What is the powerhouse of the cell? | Which organelle generates energy in a cell?
+How do I return an item I bought online? | Steps to send back an online order for a refund
 
 # must miss (look similar, different answer)
 How do I reset my password? | How do I reset my router?
 Who is the CEO of Nvidia? | Who is the CEO of AMD?
+How do I clear my browser cache? | How do I clear my DNS cache?
+How do I format a USB drive? | How do I format a date in Python?
+How do I update my phone? | How do I update my resume?
+How do I check my credit score? | How do I check my internet speed?
+How do I train a dog? | How do I train a neural network?
+How do I fix a flat tire? | How do I fix a broken screen?
+
+# must miss - entity / tech swaps
+How do I reverse a list in Python? | How do I reverse an array in JavaScript?
+What is the capital of France? | What is the capital of Spain?
+What does HTTP 404 mean? | What does HTTP 500 mean?
+How do I install PostgreSQL on Ubuntu? | How do I install MongoDB on Ubuntu?
+How do I deploy a FastAPI app on Render? | How do I deploy a Django app on Render?
+What is the population of Japan? | What is the population of South Korea?
+How do I connect Flutter to Firebase? | How do I connect Flutter to Supabase?
+Who wrote Hamlet? | Who wrote Macbeth?
+How do I sort a vector in C++? | How do I sort a slice in Go?
+What is the currency of Switzerland? | What is the currency of Sweden?
+
+# must miss - negation / opposite intent
+How do I enable dark mode? | How do I disable dark mode?
+Is Python statically typed? | Is Python not statically typed?
+How do I allow a port in UFW? | How do I block a port in UFW?
+How do I turn on two-factor authentication? | How do I turn off two-factor authentication?
+How do I hide hidden files in Linux? | How do I show hidden files in Linux?
+How do I subscribe to this newsletter? | How do I unsubscribe from this newsletter?
+How do I compress a zip file? | How do I decompress a zip file?
+How do I lock a table in PostgreSQL? | How do I unlock a table in PostgreSQL?
+How do I mount a drive in Linux? | How do I unmount a drive in Linux?
+Can I use async inside a sync function? | Can I use sync inside an async function?
+
+# must miss - numbers, versions, and dates
+What's new in Python 3.12? | What's new in Python 3.14?
+Who won the World Cup in 2018? | Who won the World Cup in 2022?
+What is the tax rate for $50,000 income? | What is the tax rate for $150,000 income?
+What does HTTP 401 mean? | What does HTTP 403 mean?
+What are the specs of the iPhone 15? | What are the specs of the iPhone 16?
+How many days are in a regular year? | How many days are in a leap year?
+What happened in the 2008 financial crisis? | What happened in the 1929 financial crisis?
+How do I upgrade from Ubuntu 22.04? | How do I upgrade from Ubuntu 24.04?
+What is the dosage for a 10 kg child? | What is the dosage for a 30 kg child?
+What is the difference between TLS 1.2 and TLS 1.3? | What is the difference between TLS 1.1 and TLS 1.2?
+
+# must miss - direction / order reversal
+How do I convert USD to EUR? | How do I convert EUR to USD?
+How do I convert JSON to CSV? | How do I convert CSV to JSON?
+How do I convert Celsius to Fahrenheit? | How do I convert Fahrenheit to Celsius?
+How do I migrate from MySQL to PostgreSQL? | How do I migrate from PostgreSQL to MySQL?
+How do I copy files from local to server via SCP? | How do I copy files from server to local via SCP?
+How do I convert a PDF to Word? | How do I convert Word to a PDF?
+
+# must miss - same topic, different intent
+What is Docker? | How do I install Docker?
+What is a REST API? | How do I secure a REST API?
+What is Redis? | How do I configure Redis persistence?
+What is Kubernetes? | How do I debug a crashing Kubernetes pod?
+What is cosine similarity? | How do I optimize cosine similarity search at scale?
+What is a JWT token? | How do I revoke a JWT token?
